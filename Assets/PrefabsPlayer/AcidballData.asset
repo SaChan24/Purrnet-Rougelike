@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bb7bc6bf4b2f934caf8280b634bce7d, type: 3}
+  m_Name: AcidballData
+  m_EditorClassIdentifier: Assembly-CSharp::AcidballData
+  attackId: Aciaball
+  attackName: Aciaball
+  levelDescriptions:
+  - Adds a shoot Fireball Weapon
+  - Adds 1 extra projectile per shot
+  - Double the damage + Fast Shooting
+  icon: {fileID: -2413806693520163455, guid: 852e82a6e83963a47b4e1915e462cd6a, type: 3}
+  prefab: {fileID: 6023805213870932271, guid: 00a086171b936cf4d80478cb4415b4e4, type: 3}
+  levels:
+  - projectileCount: 5
+    damage: 2
+    cooldown: 0.6
+    speed: 6
+  - projectileCount: 6
+    damage: 3
+    cooldown: 0.4
+    speed: 6
+  - projectileCount: 8
+    damage: 6
+    cooldown: 0.2
+    speed: 6
